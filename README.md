@@ -4,6 +4,8 @@
 
 **Software engineer · Java & Spring Boot · Kotlin & Android**
 
+<sub><code>-.- ..- ... .... -... .... .- - ..</code></sub>
+
 <br />
 
 <a href="https://skillicons.dev">
