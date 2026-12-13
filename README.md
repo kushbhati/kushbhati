@@ -1,46 +1,69 @@
-# Hi there, I'm Kushāgra 👋
+<div align="center">
 
-### Software Development Engineer
+# Kushāgra Bhātī
 
-I'm a passionate developer focusing on modern web technologies, Android development, and system utilities.
+**Software engineer · Java & Spring Boot · Kotlin & Android**
 
----
+<br />
 
-### �️ Languages and Tools
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,react,ts,kotlin,androidstudio,python&perline=8" alt="Java, Spring, PostgreSQL, React, TypeScript, Kotlin, Android Studio, Python" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=cpp,docker,aws,git,bash,linux,arch&perline=7" alt="C++, Docker, AWS, Git, Bash, Linux, Arch" />
+</a>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Shell" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Hyprland-0099CC?style=for-the-badge&logo=linux&logoColor=white" alt="Hyprland" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
+</div>
 
----
+<br />
 
-### � Featured Projects
+## 🧰 What I work with
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[HyprGlass](https://github.com/kushbhati/HyprGlass)** | Aesthetic modular configuration for Hyprland with dynamic wallpapers. | Shell, Hyprland Config |
-| **[CodeCam](https://github.com/kushbhati/CodeCam)** | Android app for optical communication (Morse) using Camera Flash. | Kotlin, C++ NDK |
-| **[GameClock](https://github.com/kushbhati/GameClockLegacy)** | Universal game timer application (Chess, Go, etc.). | Kotlin, Android |
+| Area | Stack |
+| :--- | :--- |
+| **Backend** | Java, Spring Boot, Hibernate/JPA, PostgreSQL, Liquibase, Ktor, REST APIs, JUnit & Mockito |
+| **Frontend & mobile** | React, React Native, TypeScript, Android, Jetpack Compose, Kotlin Multiplatform |
+| **Tooling** | Git, Docker, AWS, Linux (Arch + Hyprland) |
 
----
+<br />
 
-### 📊 GitHub Stats
+## 🚀 Projects
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=kushbhati&show_icons=true&theme=radical" alt="Kushagra's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushbhati&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📡 <a href="https://github.com/kushbhati/CodeCam">CodeCam</a></h3>
+      <p>Optical communication on Android: transmits Morse-encoded messages with the camera flash and reads them back with the camera.</p>
+      <p><code>Kotlin</code> <code>C++ (NDK)</code> <code>CMake</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⏳ <a href="https://github.com/kushbhati/GameClockLegacy">GameClock</a></h3>
+      <p>A customizable game timer for chess, Go and other turn-based games, with asymmetric timers, byoyomi stages, handicaps and templates.</p>
+      <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Material You</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✨ <a href="https://github.com/kushbhati/HyprGlass">HyprGlass</a></h3>
+      <p>Modular, glassmorphic Hyprland dotfiles with a matching Waybar, Rofi and Kitty theme, plus random wallpapers on startup.</p>
+      <p><code>Hyprland</code> <code>CSS</code> <code>Shell</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔦 <a href="https://github.com/kushbhati/Flashlight">Flashlight</a></h3>
+      <p>A minimal flashlight app built as a test rig for CodeCam: rapid on/off cycles, permissions and Camera2 behaviour.</p>
+      <p><code>Kotlin</code> <code>Compose</code> <code>Camera2</code></p>
+    </td>
+  </tr>
+</table>
 
----
+## 📊 Stats
 
-
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kushbhati&show_icons=true&hide_border=true&include_all_commits=true&theme=tokyonight" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=kushbhati&show_icons=true&hide_border=true&include_all_commits=true&theme=default" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kushbhati&layout=compact&hide_border=true&theme=tokyonight" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushbhati&layout=compact&hide_border=true&theme=default" alt="Top languages" />
+  </picture>
+</div>
